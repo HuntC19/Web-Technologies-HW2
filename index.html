@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SLUview</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>SLUview</h1>
+    <nav>
+      <a href="#">Filters</a>
+      <a href="#">Featured</a>
+      <a href="#">Reviews</a>
+    </nav>
+  </header>
+
+  <main class="row">
+    <aside class="col col-1">
+      <h2>Filter</h2>
+
+      <div class="filter-group">
+        <label>Category</label>
+        <select>
+        <option>All</option>
+        <option>Golf</option>
+        <option>Arenas</option>
+        <option>Homes</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Price</label>
+        <select>
+        <option>$</option>
+        <option>$$</option>
+        <option>$$$</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Min Rating</label>
+        <input type="number" value="4" min="1" max="5">
+      </div>
+    </aside>
+
+    <section class="col col-2">
+      <h2>Featured Businesses</h2>
+      <div class="card">
+        <h3>Top Golf</h3>
+        <p><em>Golf · St. Louis, MO · $$$ · ⭐ 4.4</em></p>
+        <p>A great place to play golf and have fun!</p>
+      </div>
+      <div class="card">
+        <h3>Chaefitz Arena</h3>
+        <p><em>Complex · St. Louis, MO · $$ · ⭐ 5</em></p>
+        <p>Arena for the Saint Louis University Billikens Athletics.</p>
+      </div>
+      <div class="card">
+        <h3>Hunter's House</h3>
+        <p><em>Comfort · Illinois · $ · ⭐ 5</em></p>
+        <p>My favorite place.</p>
+      </div>
+    </section>
+
+    <section class="col col-3">
+      <h2>Latest Reviews</h2>
+      <div class="card">
+        <p><strong>Tedd T.</strong> · ⭐ 5.0 · 2025-08-04</p>
+        <p>As a proud non-golfer whose idea of "hitting the green" is ordering a salad, I had a blast here!</p>
+      </div>
+      <div class="card">
+        <p><strong>Mishell H.</strong> · ⭐ 4.0 · 2025-07-07</p>
+        <p>I love Topgolf, it's always a good time. Went with friends and had fun, even though I'm not a pro golfer.</p>
+      </div>
+      <div class="card">
+        <p><strong>Jasmine D.</strong> · ⭐ 5.0 · 2025-07-03</p>
+        <p>This was my first time at this location for Topgolf, and it was amazing! Great food, fun games, and friendly staff.</p>
+      </div>
+      <div class="card">
+        <p><strong>Christy C.</strong> · ⭐ 5.0 · 2025-07-30</p>
+        <p>My first and definitely not my last time at Topgolf! I had a great time, even as a beginner.</p>
+      </div>
+      <div class="card">
+        <p><strong>Devon B.</strong> · ⭐ 5.0 · 2025-04-30</p>
+        <p>I always have such a great experience here. Fun atmosphere and excellent service every time.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SLUview (class project)</p>
+  </footer>
+</body>
+</html>
